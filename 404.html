@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page Not Found – SK Printers &amp; Computer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/jpeg" href="/images/sk-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c:#0ea5e9;--m:#e91e8c;--y:#ffc400;--k:#0e1738;--wa:#16a34a;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
+  background:radial-gradient(circle at 80% 20%,rgba(14,165,233,.22),transparent 42%),
+             radial-gradient(circle at 20% 80%,rgba(233,30,140,.20),transparent 46%),
+             linear-gradient(155deg,#080e24 0%,#12204a 100%);
+  color:#fff;font:400 1rem/1.6 var(--body);
+}
+.card{
+  max-width:520px;width:100%;text-align:center;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:38px 28px;
+  box-shadow:0 24px 56px rgba(0,0,0,.42);
+}
+.cmyk{height:4px;border-radius:999px;margin:0 auto 22px;width:96px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,#fff 75% 100%)}
+.logo{width:56px;height:56px;border-radius:14px;object-fit:cover;margin:0 auto 14px;display:block;border:1px solid rgba(255,255,255,.25)}
+h1{font-family:var(--head);font-size:clamp(2.4rem,8vw,3.4rem);font-weight:800;margin:0 0 8px;line-height:1}
+h1 span{background:linear-gradient(90deg,#38bdf8,#f472b6,#facc15);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:var(--head);font-size:1.35rem;margin:0 0 10px}
+p{color:#cbd5f5;margin:0 0 24px}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:700;
+  color:#fff;background:var(--c);transition:filter .16s ease;
+}
+.btn.call{background:var(--m)}
+.btn.wa{background:var(--wa)}
+.btn:hover{filter:brightness(1.08)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="/images/sk-logo.jpg" alt="SK Printers &amp; Computer Logo">
+    <div class="cmyk" aria-hidden="true"></div>
+    <h1><span>404</span></h1>
+    <h2>Page not found</h2>
+    <p>That page isn't available. Head back to the SK Printers &amp; Computer home page or message us directly for any printing work.</p>
+    <div class="actions">
+      <a class="btn" href="/">Back to Home</a>
+      <a class="btn call" href="tel:+916370424712">Call 6370424712</a>
+      <a class="btn wa" href="https://wa.me/916370424712" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -5,6 +5,12 @@
 <title>SK Printers &amp; Computer – Dharamgarh, Kalahandi | We Print Your Imagination</title>
 <meta name="description" content="SK Printers &amp; Computer in Dharamgarh, Kalahandi (Near DCB Bank, Main Road). Commercial colour printing, Xerox, custom ID cards &amp; lanyards, visiting cards, flex banners, sun boards, wedding invitations, photo frames and DTP.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SK Printers &amp; Computer – Dharamgarh, Kalahandi">
+<meta property="og:description" content="Commercial colour printing, Xerox, custom ID cards &amp; lanyards, visiting cards, flex banners, wedding invitations, stamps, and photo frames under one roof in Dharamgarh.">
+<meta property="og:image" content="images/neon-sign.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1738">
 <link rel="icon" type="image/jpeg" href="images/sk-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1056,16 +1062,18 @@ footer strong{color:#fff}
         </div>
       </div>
 
-      <form class="quote-box" id="quoteForm">
+      <form class="quote-box" id="quoteForm" name="quick-order" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="quick-order">
+        <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
         <h3>Quick WhatsApp Order</h3>
         <p>Select what you need below and send your inquiry straight to our WhatsApp counter.</p>
         <div class="field">
           <label for="qName">Your Name</label>
-          <input id="qName" type="text" placeholder="e.g., Rajesh / School Name" autocomplete="name">
+          <input id="qName" name="name" type="text" placeholder="e.g., Rajesh / School Name" autocomplete="name">
         </div>
         <div class="field">
           <label for="qService">Service Needed</label>
-          <select id="qService">
+          <select id="qService" name="service">
             <option value="Printing & Xerox">Printing &amp; Xerox</option>
             <option value="Digital Colour Printing">Digital Colour Printing</option>
             <option value="ID Cards & Lanyards">ID Cards &amp; Lanyards</option>
@@ -1082,7 +1090,7 @@ footer strong{color:#fff}
         </div>
         <div class="field">
           <label for="qNotes">Quantity / Size / Details</label>
-          <textarea id="qNotes" placeholder="e.g., 100 student ID cards with printed lanyards, or 500 visiting cards..."></textarea>
+          <textarea id="qNotes" name="details" placeholder="e.g., 100 student ID cards with printed lanyards, or 500 visiting cards..."></textarea>
         </div>
         <button class="btn wa" type="submit" style="width:100%">Send Inquiry on WhatsApp →</button>
       </form>
@@ -1171,12 +1179,20 @@ footer strong{color:#fff}
     });
   });
 
-  // WhatsApp Quote Form Submit
-  document.getElementById('quoteForm').addEventListener('submit', (e) => {
+  // WhatsApp Quote Form Submit (+ optional Netlify Forms logging when hosted)
+  const quoteForm = document.getElementById('quoteForm');
+  quoteForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = document.getElementById('qName').value.trim();
     const service = serviceSelect.value;
     const notes = notesInput.value.trim();
+    if (window.location.protocol.startsWith('http')) {
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(quoteForm)).toString()
+      }).catch(() => {});
+    }
     const lines = [
       'Hello SK Printers & Computer,',
       name ? `Name: ${name}` : null,
