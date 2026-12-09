@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SK Printers &amp; Computer – Dharamgarh, Kalahandi | We Print Your Imagination</title>
+<meta name="description" content="SK Printers &amp; Computer in Dharamgarh, Kalahandi (Near DCB Bank, Main Road). Commercial colour printing, Xerox, custom ID cards &amp; lanyards, visiting cards, flex banners, sun boards, wedding invitations, photo frames and DTP.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/jpeg" href="images/sk-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c:#0ea5e9;
+  --m:#e91e8c;
+  --y:#ffc400;
+  --k:#0e1738;
+  --k-deep:#080e24;
+  --wa:#16a34a;
+  --bg:#ffffff;
+  --surface:#f5f7fc;
+  --surface-2:#ebeffa;
+  --card:#ffffff;
+  --text:#131b36;
+  --muted:#525d7d;
+  --line:#dfe5f3;
+  --on-k:#ffffff;
+  --shadow-sm:0 4px 14px rgba(14,23,56,.06);
+  --shadow-md:0 14px 34px rgba(14,23,56,.10);
+  --shadow-lg:0 24px 56px rgba(8,14,36,.28);
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r-sm:10px;
+  --r-md:16px;
+  --r-lg:22px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b1128;--surface:#121b3f;--surface-2:#192452;--card:#151f47;
+    --text:#eef2ff;--muted:#a9b4d6;--line:#26346d;--k:#080e24;
+    --shadow-sm:0 4px 14px rgba(0,0,0,.25);
+    --shadow-md:0 14px 34px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b1128;--surface:#121b3f;--surface-2:#192452;--card:#151f47;
+  --text:#eef2ff;--muted:#a9b4d6;--line:#26346d;--k:#080e24;
+  --shadow-sm:0 4px 14px rgba(0,0,0,.25);
+  --shadow-md:0 14px 34px rgba(0,0,0,.35);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:400 1rem/1.62 var(--body);
+  -webkit-font-smoothing:antialiased;
+  -webkit-text-size-adjust:100%;
+  padding-top:env(safe-area-inset-top,0px);
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--m);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+h1,h2,h3,h4{font-family:var(--head);line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4vw,2.75rem);font-weight:800}
+
+/* CMYK top hairline */
+.cmyk-bar{
+  height:4px;
+  background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,var(--k) 75% 100%);
+}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:40;
+  background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+header .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  height:68px;gap:14px;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:10px;
+  text-decoration:none;min-width:0;flex:1;
+}
+.brand img{
+  width:42px;height:42px;border-radius:10px;object-fit:cover;
+  border:1px solid var(--line);background:#fff;flex-shrink:0;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-title{
+  font-family:var(--head);font-weight:800;font-size:clamp(.98rem,3.6vw,1.18rem);
+  letter-spacing:-.025em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.brand-title b{
+  background:linear-gradient(90deg,var(--c),var(--m));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.brand-sub{font-size:.72rem;color:var(--muted);font-weight:500;letter-spacing:.02em;white-space:nowrap}
+@media(max-width:440px){
+  header .wrap{gap:8px}
+  .brand{gap:8px}
+  .brand img{width:36px;height:36px;border-radius:8px}
+  .brand-title{font-size:.94rem}
+  .brand-sub{font-size:.66rem}
+  .nav-actions{gap:6px;flex-shrink:0}
+  .icon-btn{width:36px;height:36px}
+}
+
+nav{display:flex;align-items:center;gap:20px}
+nav a.nav-link{
+  text-decoration:none;font-weight:500;font-size:.95rem;
+  color:var(--muted);transition:color .18s ease;white-space:nowrap;
+}
+nav a.nav-link:hover{color:var(--text)}
+
+.nav-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{
+  width:40px;height:40px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--text);
+  display:inline-flex;align-items:center;justify-content:center;
+  cursor:pointer;transition:background .18s ease,transform .18s ease;
+}
+.icon-btn:hover{background:var(--surface-2);transform:translateY(-1px)}
+.menu-btn{display:none}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font:700 .96rem var(--body);padding:12px 22px;border-radius:999px;
+  text-decoration:none;border:2px solid transparent;min-height:46px;
+  cursor:pointer;transition:transform .16s ease,filter .16s ease,box-shadow .16s ease;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn:active{transform:translateY(0)}
+.btn.sm{min-height:40px;padding:8px 16px;font-size:.9rem}
+.btn.call{background:var(--m);color:#fff;box-shadow:0 8px 22px rgba(233,30,140,.28)}
+.btn.wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(22,163,74,.26)}
+.btn.cyan{background:var(--c);color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--text);background:transparent}
+.btn.ghost-dark{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+.btn.ghost-dark:hover{background:rgba(255,255,255,.14)}
+
+@media(max-width:900px){
+  nav a.nav-link{display:none}
+  .menu-btn{display:inline-flex}
+  .header-call{display:none}
+}
+
+/* Mobile Drawer */
+.drawer{
+  display:none;flex-direction:column;gap:6px;
+  padding:14px 20px 18px;border-bottom:1px solid var(--line);
+  background:var(--bg);
+}
+.drawer.open{display:flex}
+.drawer a{
+  text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px;
+  color:var(--text);
+}
+.drawer a:hover{background:var(--surface)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 82% 20%,rgba(14,165,233,.24),transparent 42%),
+             radial-gradient(circle at 60% 85%,rgba(233,30,140,.22),transparent 46%),
+             linear-gradient(155deg,#080e24 0%,#12204a 58%,#161c42 100%);
+  color:var(--on-k);
+  padding:54px 0 68px;
+}
+.hero .wrap{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:42px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  font-size:.82rem;font-weight:600;color:#dbe4ff;margin-bottom:18px;
+}
+.eyebrow .cmyk-dots{display:inline-flex;gap:5px}
+.eyebrow .cmyk-dots i{width:8px;height:8px;border-radius:50%;display:block}
+
+.hero h1{font-size:clamp(2.35rem,5.4vw,4.15rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#38bdf8,#f472b6,#facc15);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{
+  font-size:1.12rem;max-width:44ch;margin:18px 0 26px;color:#d6def7;
+}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);
+}
+.hero-stat strong{display:block;font-family:var(--head);font-size:1.12rem;color:#fff}
+.hero-stat span{display:block;font-size:.82rem;color:#b8c4e6}
+
+.hero-visual{position:relative}
+.neon-frame{
+  position:relative;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 28px 64px rgba(0,0,0,.48),0 0 40px rgba(14,165,233,.20);
+  background:#0a0f22;
+}
+.neon-frame img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.neon-caption{
+  display:flex;align-items:center;justify-content:flex-end;gap:12px;
+  padding:12px 16px;background:rgba(8,14,36,.88);
+  border-top:1px solid rgba(255,255,255,.1);font-size:.84rem;color:#d7e0fa;
+}
+.neon-caption b{color:var(--y)}
+@media(min-width:921px){
+  .neon-caption span{display:none}
+}
+@media(max-width:920px){
+  .neon-caption{justify-content:space-between}
+}
+
+.hero-float-card{
+  position:absolute;left:-18px;bottom:-20px;
+  display:flex;align-items:center;gap:12px;
+  background:rgba(255,255,255,.96);color:#131b36;
+  padding:10px 14px;border-radius:14px;
+  box-shadow:0 16px 36px rgba(0,0,0,.35);
+  max-width:295px;border:1px solid rgba(255,255,255,.7);
+}
+.hero-float-card img{
+  width:46px;height:46px;border-radius:10px;object-fit:cover;flex-shrink:0;
+}
+.hero-float-card strong{display:block;font-family:var(--head);font-size:.94rem;line-height:1.15}
+.hero-float-card span{display:block;font-size:.76rem;color:#4f5a7b;margin-top:2px}
+
+@media(max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .hero-float-card{position:static;margin-top:14px;max-width:none}
+}
+@media(max-width:560px){
+  .hero{padding:38px 0 48px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* Section base */
+section{padding:76px 0}
+.section-head{
+  display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;
+  gap:16px;margin-bottom:32px;
+}
+.section-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  color:var(--m);margin-bottom:8px;
+}
+.intro{max-width:58ch;color:var(--muted);margin:10px 0 0}
+
+/* Services */
+.services{background:var(--bg)}
+.filter-tabs{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;
+}
+.tab-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  padding:8px 16px;border-radius:999px;font-weight:600;font-size:.9rem;
+  cursor:pointer;transition:all .16s ease;
+}
+.tab-btn:hover{border-color:var(--c);color:var(--text)}
+.tab-btn.active{
+  background:var(--k);color:#fff;border-color:var(--k);
+}
+:root[data-theme="dark"] .tab-btn.active{background:var(--c);border-color:var(--c);color:#080e24}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .tab-btn.active{background:var(--c);border-color:var(--c);color:#080e24}
+}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.tile{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:20px;border-top:4px solid var(--c);
+  display:flex;flex-direction:column;gap:8px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.tile[data-accent="m"]{border-top-color:var(--m)}
+.tile[data-accent="y"]{border-top-color:var(--y)}
+.tile[data-accent="k"]{border-top-color:var(--k)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tile[data-accent="k"]{border-top-color:#7c8fe8}}
+:root[data-theme="dark"] .tile[data-accent="k"]{border-top-color:#7c8fe8}
+.tile.is-hidden{display:none}
+
+.tile-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tile-ic{
+  width:42px;height:42px;border-radius:12px;
+  background:var(--surface);color:var(--c);
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.tile[data-accent="m"] .tile-ic{color:var(--m)}
+.tile[data-accent="y"] .tile-ic{color:#d99000}
+.tile[data-accent="k"] .tile-ic{color:var(--text)}
+.tile-cat{
+  font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--muted);background:var(--surface);padding:3px 9px;border-radius:999px;
+}
+.tile h3{font-size:1.08rem;font-weight:700;margin-top:4px}
+.tile p{margin:0;font-size:.92rem;color:var(--muted);line-height:1.48;flex:1}
+.tile-link{
+  display:inline-flex;align-items:center;gap:5px;margin-top:6px;
+  font-size:.84rem;font-weight:700;color:var(--c);text-decoration:none;
+}
+.tile[data-accent="m"] .tile-link{color:var(--m)}
+.tile-link:hover{text-decoration:underline}
+
+/* ID Cards & Lanyards */
+.cards{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards-layout{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0;padding:0;list-style:none}
+.chips li{
+  background:var(--card);border:1px solid var(--line);
+  padding:8px 15px;border-radius:999px;font-weight:500;font-size:.92rem;
+  box-shadow:var(--shadow-sm);
+}
+.chips li::before{content:"✓";color:var(--wa);font-weight:800;margin-right:7px}
+
+.cards-media{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:stretch}
+.photo-card{
+  position:relative;border-radius:var(--r-md);overflow:hidden;
+  border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow-md);
+  cursor:zoom-in;
+}
+.photo-card img{
+  width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;
+  transition:transform .35s ease;
+}
+.photo-card:hover img{transform:scale(1.03)}
+.photo-badge{
+  position:absolute;left:10px;right:10px;bottom:10px;
+  background:rgba(8,14,36,.82);color:#fff;backdrop-filter:blur(6px);
+  padding:8px 12px;border-radius:10px;font-size:.8rem;line-height:1.3;
+}
+.photo-badge strong{display:block;font-size:.84rem;color:var(--y)}
+
+@media(max-width:900px){
+  .cards-layout{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .cards-media{grid-template-columns:1fr}
+}
+
+/* Gallery / Made at SK Printers */
+.work{background:var(--bg)}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:18px;
+}
+.g-item{
+  grid-column:span 4;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;cursor:zoom-in;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.g-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.g-item.wide{grid-column:span 6}
+.g-thumb{position:relative;overflow:hidden;background:var(--surface-2)}
+.g-thumb img{
+  width:100%;height:260px;object-fit:contain;padding:10px;
+  transition:transform .35s ease;
+}
+.g-item.wide .g-thumb img{height:290px}
+.g-thumb.cover img{object-fit:cover;padding:0}
+.g-item:hover .g-thumb img{transform:scale(1.03)}
+.g-tag{
+  position:absolute;top:12px;left:12px;
+  background:rgba(8,14,36,.82);color:#fff;
+  padding:4px 10px;border-radius:999px;font-size:.75rem;font-weight:700;
+}
+.g-body{padding:16px 18px}
+.g-body h3{font-size:1.12rem;margin-bottom:5px}
+.g-body p{margin:0;font-size:.9rem;color:var(--muted)}
+
+@media(max-width:900px){
+  .g-item,.g-item.wide{grid-column:span 6}
+}
+@media(max-width:620px){
+  .g-item,.g-item.wide{grid-column:span 12}
+  .g-thumb img,.g-item.wide .g-thumb img{height:230px}
+}
+
+/* Studio / Equipment & Workflow */
+.studio{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.studio-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:42px;align-items:center}
+.machine-wrap{
+  position:relative;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-md);background:var(--card);
+  cursor:zoom-in;
+}
+.machine-wrap img{
+  width:100%;height:420px;object-fit:contain;background:#f3f5fa;padding:12px;
+}
+.machine-label{
+  background:var(--k);color:#fff;padding:14px 18px;
+  border-top:1px solid var(--line);
+}
+.machine-label strong{display:block;font-family:var(--head);font-size:1.05rem;color:#38bdf8}
+.machine-label span{font-size:.84rem;color:#d6def7}
+@media(max-width:600px){
+  .machine-wrap img{height:320px}
+}
+
+.steps-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.step-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:18px;box-shadow:var(--shadow-sm);
+}
+.step-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:28px;height:28px;border-radius:8px;font-family:var(--head);font-weight:800;
+  font-size:.85rem;color:#fff;background:var(--c);margin-bottom:8px;
+}
+.step-box:nth-child(2) .step-num{background:var(--m)}
+.step-box:nth-child(3) .step-num{background:#e09f00}
+.step-box:nth-child(4) .step-num{background:var(--wa)}
+.step-box h3{font-size:1.05rem;margin-bottom:4px}
+.step-box p{margin:0;font-size:.9rem;color:var(--muted)}
+
+@media(max-width:900px){.studio-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.steps-list{grid-template-columns:1fr}}
+
+/* Contact & Quick WhatsApp Quote */
+.contact{
+  background:linear-gradient(155deg,#080e24 0%,#12204a 100%);
+  color:var(--on-k);
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.contact h2{margin-bottom:10px}
+.contact .intro{color:#cbd5f5;margin-bottom:22px}
+.phone-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline;margin-bottom:18px}
+.num-main{
+  font-family:var(--head);font-size:clamp(1.85rem,4.5vw,2.65rem);
+  font-weight:800;text-decoration:none;color:var(--y);
+}
+.num-alt{
+  font-family:var(--head);font-size:1.2rem;font-weight:700;
+  text-decoration:none;color:#dbe4ff;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);
+}
+.num-alt:hover{background:rgba(255,255,255,.1)}
+
+.info-cards{display:grid;gap:12px;margin-bottom:22px}
+.info-item{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:12px;padding:12px 16px;font-size:.96rem;color:#e5ecff;
+}
+.info-item strong{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#93c5fd;margin-bottom:2px}
+.info-item a{text-decoration:none}
+.info-item a:hover{text-decoration:underline}
+
+.quote-box{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--r-lg);padding:26px;
+}
+.quote-box h3{font-size:1.35rem;margin-bottom:6px}
+.quote-box p{margin:0 0 18px;color:#cbd5f5;font-size:.94rem}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.84rem;font-weight:600;color:#dbe4ff;margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;padding:11px 13px;border-radius:10px;
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(8,14,36,.72);color:#fff;font-size:.95rem;
+}
+.field select option{background:#0e1738;color:#fff}
+.field input::placeholder,.field textarea::placeholder{color:#8fa0cf}
+.field textarea{min-height:82px;resize:vertical}
+
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+/* Footer */
+footer{
+  background:var(--k-deep);color:#a9b4d6;text-align:center;
+  font-size:.9rem;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));
+  border-top:1px solid rgba(255,255,255,.1);
+}
+footer strong{color:#fff}
+
+/* Mobile Sticky Action Bar */
+.bar{display:none}
+@media(max-width:720px){
+  .bar{
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    position:fixed;left:0;right:0;bottom:0;z-index:45;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+    background:color-mix(in srgb,var(--bg) 94%,transparent);
+    backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+  }
+  .bar .btn{width:100%}
+  footer{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+}
+
+/* Lightbox Modal */
+.lightbox{
+  position:fixed;inset:0;z-index:80;
+  background:rgba(6,10,24,.90);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.lightbox.open{display:flex}
+.lightbox-inner{
+  position:relative;max-width:920px;width:100%;
+  display:flex;flex-direction:column;align-items:center;gap:12px;
+}
+.lightbox-inner img{
+  max-height:78vh;width:auto;max-width:100%;
+  border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6);
+  background:#111;
+}
+.lightbox-caption{color:#e2e8f0;font-size:.96rem;text-align:center}
+.lightbox-close{
+  position:absolute;top:-10px;right:-4px;
+  width:42px;height:42px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(15,23,42,.9);color:#fff;font-size:1.35rem;line-height:1;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+.lightbox-close:hover{background:var(--m);border-color:var(--m)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="cmyk-bar" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="images/sk-logo.jpg" alt="SK Printers &amp; Computer Logo">
+      <span class="brand-text">
+        <span class="brand-title">SK <b>Printers</b> &amp; Computer</span>
+        <span class="brand-sub">Dharamgarh, Kalahandi</span>
+      </span>
+    </a>
+    <nav aria-label="Primary">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#cards">ID Cards</a>
+      <a class="nav-link" href="#work">Our Work</a>
+      <a class="nav-link" href="#studio">Our Shop</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="btn sm call header-call" href="tel:+916370424712">Call 6370424712</a>
+      <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="#services">Services</a>
+    <a href="#cards">ID Cards &amp; Lanyards</a>
+    <a href="#work">Our Work Gallery</a>
+    <a href="#studio">Our Print Studio</a>
+    <a href="#contact">Contact &amp; Quick Order</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">
+          <span class="cmyk-dots" aria-hidden="true">
+            <i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i><i style="background:#fff"></i>
+          </span>
+          Design · Print · Finish · Deliver
+        </div>
+        <h1>We print your <em>imagination.</em></h1>
+        <p class="lead">Quality that speaks — Xerox, commercial colour printing, custom ID cards &amp; lanyards, flex banners, wedding invitations, stamps, and photo frames under one roof in Dharamgarh.</p>
+        <div class="cta">
+          <a class="btn call" href="tel:+916370424712">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 6370424712
+          </a>
+          <a class="btn wa" href="https://wa.me/916370424712" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp Your File
+          </a>
+          <a class="btn ghost-dark" href="#services">View All Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>20+ Services</strong><span>Prints, cards, signs &amp; DTP</span></div>
+          <div class="hero-stat"><strong>Same-Day Jobs</strong><span>Fast turnaround while you wait</span></div>
+          <div class="hero-stat"><strong>Main Road</strong><span>Near DCB Bank, Dharamgarh</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="neon-frame">
+          <img src="images/neon-sign.jpg" alt="SK Printers glowing neon sign in cyan, magenta, and yellow inside the Dharamgarh shop">
+          <div class="neon-caption">
+            <span>SK Printers &amp; Computer · Dharamgarh</span>
+            <b>Quality That Speaks...</b>
+          </div>
+        </div>
+        <div class="hero-float-card">
+          <img src="images/sk-logo.jpg" alt="SK Printers &amp; Computer Emblem">
+          <div>
+            <strong>Proprietor: Sampad Khansama</strong>
+            <span>Send files on WhatsApp &amp; pick up ready prints</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Full-Service Print Shop</div>
+          <h2>Everything we print &amp; design</h2>
+          <p class="intro">From single-page Xerox and passport photos to bulk school ID kits, wedding cards, and full shop signboards.</p>
+        </div>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Filter services by category">
+        <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Services (21)</button>
+        <button class="tab-btn" type="button" data-filter="prints" role="tab" aria-selected="false">Prints &amp; Office</button>
+        <button class="tab-btn" type="button" data-filter="cards" role="tab" aria-selected="false">ID &amp; Business Cards</button>
+        <button class="tab-btn" type="button" data-filter="signage" role="tab" aria-selected="false">Banners &amp; Signage</button>
+        <button class="tab-btn" type="button" data-filter="events" role="tab" aria-selected="false">Invitations &amp; Gifts</button>
+      </div>
+
+      <div class="grid" id="servicesGrid">
+        <article class="tile" data-cat="prints" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
+            <span class="tile-cat">Prints</span>
+          </div>
+          <h3>Printing &amp; Xerox</h3>
+          <p>Fast, crisp photocopies and high-speed document printing for school, college, and office.</p>
+          <a class="tile-link" href="#contact" data-service="Printing & Xerox">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22a8 8 0 0 0 8-8c0-4.4-3.6-8-8-8s-8 3.6-8 8c0 2.2 1.2 4 3 4h1.5a1.5 1.5 0 0 1 1.5 1.5c0 1.4 1.1 2.5 2 2.5z"/></svg></span>
+            <span class="tile-cat">Prints</span>
+          </div>
+          <h3>Digital Colour Printing</h3>
+          <p>Rich, vibrant colour prints on standard, glossy, and thick art paper on our Fujifilm digital press.</p>
+          <a class="tile-link" href="#contact" data-service="Digital Colour Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="k">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg></span>
+            <span class="tile-cat">Prints</span>
+          </div>
+          <h3>B/W Document Printing</h3>
+          <p>Clean, economical black-and-white prints for notes, forms, manuals, and bulk sets.</p>
+          <a class="tile-link" href="#contact" data-service="B/W Document Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
+            <span class="tile-cat">Photo</span>
+          </div>
+          <h3>Photo &amp; Passport Photo</h3>
+          <p>Instant studio-quality passport photos for exams and IDs, plus high-gloss photo prints.</p>
+          <a class="tile-link" href="#contact" data-service="Passport & Photo Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+            <span class="tile-cat">Computer</span>
+          </div>
+          <h3>Typing &amp; DTP Work</h3>
+          <p>Odia &amp; English typing, Word, Excel, PowerPoint formatting, resumes, and page layout design.</p>
+          <a class="tile-link" href="#contact" data-service="Typing & DTP Work">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></span>
+            <span class="tile-cat">Finishing</span>
+          </div>
+          <h3>Lamination</h3>
+          <p>Clear protective thermal lamination for certificates, mark sheets, photos, and ID documents.</p>
+          <a class="tile-link" href="#contact" data-service="Lamination">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+            <span class="tile-cat">Finishing</span>
+          </div>
+          <h3>Spiral Binding</h3>
+          <p>Neat spiral binding with transparent covers for project reports, study notes, and booklets.</p>
+          <a class="tile-link" href="#contact" data-service="Spiral Binding">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="cards" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2M15 12h2M7 16h10"/></svg></span>
+            <span class="tile-cat">ID Cards</span>
+          </div>
+          <h3>ID Cards &amp; Lanyards</h3>
+          <p>Complete student, employee, school, and government ID cards with custom-printed lanyards.</p>
+          <a class="tile-link" href="#contact" data-service="ID Cards & Lanyards">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="cards" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+            <span class="tile-cat">Business</span>
+          </div>
+          <h3>Visiting Cards</h3>
+          <p>Custom-designed matte, glossy, and textured business cards that leave a lasting impression.</p>
+          <a class="tile-link" href="#contact" data-service="Visiting Cards">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="cards" data-accent="k">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><line x1="13" y1="10" x2="18" y2="10"/><line x1="13" y1="14" x2="17" y2="14"/></svg></span>
+            <span class="tile-cat">PVC Cards</span>
+          </div>
+          <h3>PVC Card Printing</h3>
+          <p>Waterproof, wallet-size durable plastic cards for Aadhar, PAN, Voter ID, licence, and clubs.</p>
+          <a class="tile-link" href="#contact" data-service="PVC Card Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="cards" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v4H5z"/><path d="M7 17v-3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/><path d="M10 12V7a2 2 0 1 1 4 0v5"/></svg></span>
+            <span class="tile-cat">Office</span>
+          </div>
+          <h3>Rubber &amp; Self-Ink Stamps</h3>
+          <p>Custom round, rectangular, and pocket self-inking stamps for shops, doctors, and offices.</p>
+          <a class="tile-link" href="#contact" data-service="Stamps">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="signage" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span>
+            <span class="tile-cat">Signage</span>
+          </div>
+          <h3>Flex &amp; Banner Printing</h3>
+          <p>Large-format weather-resistant banners for shop fronts, grand openings, rallies, and events.</p>
+          <a class="tile-link" href="#contact" data-service="Flex & Banner Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="signage" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+            <span class="tile-cat">Signage</span>
+          </div>
+          <h3>Sun Board Signage</h3>
+          <p>Rigid, sharp-edged sun board displays and indoor wall branding that make your shop stand out.</p>
+          <a class="tile-link" href="#contact" data-service="Sun Board Signage">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="signage" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="16" rx="1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="7" y1="22" x2="17" y2="22"/></svg></span>
+            <span class="tile-cat">Display</span>
+          </div>
+          <h3>Roll-Up Standees</h3>
+          <p>Portable roll-up standees for coaching centres, product launches, clinics, and receptions.</p>
+          <a class="tile-link" href="#contact" data-service="Roll-Up Standee">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="signage" data-accent="k">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span>
+            <span class="tile-cat">Promo</span>
+          </div>
+          <h3>Poster Printing</h3>
+          <p>Bright admission, festival, coaching, and birthday posters printed in any size up to A3+.</p>
+          <a class="tile-link" href="#contact" data-service="Poster Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="events" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+            <span class="tile-cat">Events</span>
+          </div>
+          <h3>Wedding &amp; Event Invitations</h3>
+          <p>Traditional Odia &amp; modern wedding cards, Brata Upanayan cards, and function invitations.</p>
+          <a class="tile-link" href="#contact" data-service="Invitation Cards">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="events" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span class="tile-cat">Awards</span>
+          </div>
+          <h3>Certificate Printing</h3>
+          <p>Crisp, thick-card achievement, sports, and course completion certificates with custom borders.</p>
+          <a class="tile-link" href="#contact" data-service="Certificate Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="prints" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <span class="tile-cat">Office</span>
+          </div>
+          <h3>Envelope Printing</h3>
+          <p>Branded office, hospital, and wedding envelopes printed with your logo and address.</p>
+          <a class="tile-link" href="#contact" data-service="Envelope Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="signage" data-accent="m">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span>
+            <span class="tile-cat">Labels</span>
+          </div>
+          <h3>Sticker &amp; Label Printing</h3>
+          <p>Custom product labels, packaging stickers, and vinyl decals cut to your exact shape.</p>
+          <a class="tile-link" href="#contact" data-service="Sticker Printing">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="events" data-accent="c">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg></span>
+            <span class="tile-cat">Gifts</span>
+          </div>
+          <h3>Photo Frames</h3>
+          <p>Beautifully printed and framed family portraits, gift collages, and wall memory frames.</p>
+          <a class="tile-link" href="#contact" data-service="Photo Frames">Order on WhatsApp →</a>
+        </article>
+
+        <article class="tile" data-cat="events" data-accent="y">
+          <div class="tile-top">
+            <span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+            <span class="tile-cat">Custom</span>
+          </div>
+          <h3>Customized Printing</h3>
+          <p>Personalized gift prints, custom thank-you inserts, badges, and bespoke print projects.</p>
+          <a class="tile-link" href="#contact" data-service="Customized Printing">Order on WhatsApp →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ID CARDS & LANYARDS SHOWCASE -->
+  <section class="cards" id="cards">
+    <div class="wrap cards-layout">
+      <div>
+        <div class="section-tag">Trusted by Schools, Offices &amp; Govt.</div>
+        <h2>Custom ID cards &amp; printed lanyards</h2>
+        <p class="intro">From single PVC card reprints to bulk institutional orders with multi-colour logo lanyards and durable holders—we handle design, photo cropping, and finishing.</p>
+        <ul class="chips">
+          <li>Student ID card</li>
+          <li>Employee ID card</li>
+          <li>College ID card</li>
+          <li>School ID card</li>
+          <li>Custom printed lanyards</li>
+          <li>Aadhar PVC card</li>
+          <li>Voter ID card</li>
+          <li>PAN card</li>
+          <li>Driving licence card</li>
+          <li>Membership card</li>
+          <li>Press card</li>
+          <li>Access &amp; visitor card</li>
+        </ul>
+        <div class="cta">
+          <a class="btn call" href="#contact" data-service="ID Cards & Lanyards">Request Bulk ID Quote</a>
+          <a class="btn ghost" href="tel:+916370424712">Call for Rates</a>
+        </div>
+      </div>
+
+      <div class="cards-media">
+        <div class="photo-card js-zoom" data-src="images/lanyards-collection.jpg" data-caption="Custom printed lanyards &amp; ID holders delivered for schools, banks, and Odisha government departments.">
+          <img src="images/lanyards-collection.jpg" alt="Collection of custom printed school, corporate, and government ID card lanyards made by SK Printers">
+          <div class="photo-badge">
+            <strong>School &amp; Institution Orders</strong>
+            Printed satin &amp; ribbon lanyards with holders
+          </div>
+        </div>
+        <div class="photo-card js-zoom" data-src="images/lanyards-pair.jpg" data-caption="Close-up of crisp full-colour custom lanyard printing for Notified Area Council Dharmagada and Odisha Health Dept.">
+          <img src="images/lanyards-pair.jpg" alt="Two custom printed ID lanyards for NAC Dharmagada and Health Department of Odisha">
+          <div class="photo-badge">
+            <strong>Crisp Logo Printing</strong>
+            Vibrant, fade-resistant finish
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR WORK GALLERY -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Real Samples From Our Shop</div>
+          <h2>Made at SK Printers &amp; Computer</h2>
+          <p class="intro">Click any photo below to inspect the actual print quality, colours, and finishes delivered to our customers in Dharamgarh.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <article class="g-item wide js-zoom" data-src="images/visiting-cards.jpg" data-caption="Visiting cards &amp; custom customer thank-you cards printed in vibrant CMYK for SK Printers &amp; Computer.">
+          <div class="g-thumb">
+            <img src="images/visiting-cards.jpg" alt="SK Printers &amp; Computer printed visiting cards and thank-you cards">
+            <span class="g-tag">Visiting &amp; Thank-You Cards</span>
+          </div>
+          <div class="g-body">
+            <h3>Business &amp; Thank-You Cards</h3>
+            <p>Sharp typography, rich gradients, and clean edges on thick card stock—ideal for shops, clinics, and professionals.</p>
+          </div>
+        </article>
+
+        <article class="g-item wide js-zoom" data-src="images/wedding-card.jpg" data-caption="Traditional Odia wedding invitation card printed by SK Printers, Dharamgarh.">
+          <div class="g-thumb">
+            <img src="images/wedding-card.jpg" alt="Traditional Odia wedding invitation card printed by SK Printers Dharamgarh">
+            <span class="g-tag">Wedding Invitations</span>
+          </div>
+          <div class="g-body">
+            <h3>Designer Wedding Cards</h3>
+            <p>Elegant marriage invitations with crisp Odia &amp; English typesetting, sacred motifs, and golden cord finishes.</p>
+          </div>
+        </article>
+
+        <article class="g-item js-zoom" data-src="images/invitation-floral.jpg" data-caption="Floral Brata Upanayan ceremony invitation envelope printed by SK Printers, Dharamgarh.">
+          <div class="g-thumb">
+            <img src="images/invitation-floral.jpg" alt="Floral Odia Brata Upanayan ceremony invitation printed by SK Printers">
+            <span class="g-tag">Ceremony Cards</span>
+          </div>
+          <div class="g-body">
+            <h3>Upanayan &amp; Ceremony Cards</h3>
+            <p>Custom floral &amp; traditional invitation prints tailored for family celebrations.</p>
+          </div>
+        </article>
+
+        <article class="g-item js-zoom" data-src="images/invitation-classic.jpg" data-caption="Classic textured invitation card with Ganesh motif and clean Odia printing.">
+          <div class="g-thumb">
+            <img src="images/invitation-classic.jpg" alt="Classic textured Odia invitation card printed at SK Printers">
+            <span class="g-tag">Custom Layouts</span>
+          </div>
+          <div class="g-body">
+            <h3>Festive &amp; Function Invites</h3>
+            <p>Clean layout design and fast bulk printing for birthdays, housewarmings, and pujas.</p>
+          </div>
+        </article>
+
+        <article class="g-item js-zoom" data-src="images/neon-sign.jpg" data-caption="Our signature CMY neon sign lighting up SK Printers &amp; Computer in Dharamgarh.">
+          <div class="g-thumb cover">
+            <img src="images/neon-sign.jpg" alt="Glowing SK Printers neon sign in cyan, magenta, and yellow">
+            <span class="g-tag">Brand &amp; Signage</span>
+          </div>
+          <div class="g-body">
+            <h3>Shop Boards &amp; Branding</h3>
+            <p>Bold flex banners, sun boards, and standees designed to catch attention from the street.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO / EQUIPMENT & 4-STEP PROCESS -->
+  <section class="studio" id="studio">
+    <div class="wrap studio-grid">
+      <div class="machine-wrap js-zoom" data-src="images/fujifilm-printer.jpg" data-caption="Commercial FUJIFILM Apeos C3570 multifunction colour production press at SK Printers &amp; Computer, Dharamgarh.">
+        <img src="images/fujifilm-printer.jpg" alt="Commercial Fujifilm Apeos C3570 colour printer at SK Printers &amp; Computer">
+        <div class="machine-label">
+          <strong>FUJIFILM Apeos C3570 Digital Press</strong>
+          <span>Commercial high-speed colour &amp; B/W production for sharp text &amp; true-to-life photos.</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-tag">Why Choose Us</div>
+        <h2>Your ideas, our prints — ready fast.</h2>
+        <p class="intro">Equipped with commercial Fujifilm digital printing hardware and in-house DTP designers, we deliver reliable quality without long waits.</p>
+
+        <div class="steps-list">
+          <div class="step-box">
+            <span class="step-num">01</span>
+            <h3>Design</h3>
+            <p>Bring your idea, rough note, or PDF. We handle Odia &amp; English typing, layout, and colour setup.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">02</span>
+            <h3>Print</h3>
+            <p>Vibrant CMYK output on commercial Fujifilm printers for sharp text, photos, and cards.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">03</span>
+            <h3>Finish</h3>
+            <p>Careful lamination, spiral binding, PVC cutting, lanyard assembly, and framing.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">04</span>
+            <h3>Deliver</h3>
+            <p>Most small jobs are ready while you wait at our Main Road shop near DCB Bank.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & QUICK WHATSAPP ORDER -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="section-tag" style="color:#38bdf8">Visit or Message Us</div>
+        <h2>Get your print job started</h2>
+        <p class="intro">Call us directly, drop by our shop on Main Road, or send your document/photo on WhatsApp for quick pricing and turnaround.</p>
+
+        <div class="phone-row">
+          <a class="num-main" href="tel:+916370424712">6370424712</a>
+          <a class="num-alt" href="tel:+918342942800">+91 8342942800</a>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-item">
+            <strong>Proprietor</strong>
+            Sampad Khansama
+          </div>
+          <div class="info-item">
+            <strong>Shop Address</strong>
+            SK Printers &amp; Computer, Main Road, Near DCB Bank, Dharamgarh, Kalahandi, Odisha – 766015
+          </div>
+          <div class="info-item">
+            <strong>Email &amp; Instagram</strong>
+            <a href="mailto:sampad8726@gmail.com">sampad8726@gmail.com</a> ·
+            <a href="https://www.instagram.com/sk_printers_dmg/" target="_blank" rel="noopener">@sk_printers_dmg</a>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn wa" href="https://wa.me/916370424712" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn ghost-dark" href="https://www.google.com/maps/search/?api=1&amp;query=SK+Printers+and+Computer+Near+DCB+Bank+Main+Road+Dharamgarh+Odisha+766015" target="_blank" rel="noopener">Open Google Maps</a>
+        </div>
+      </div>
+
+      <form class="quote-box" id="quoteForm">
+        <h3>Quick WhatsApp Order</h3>
+        <p>Select what you need below and send your inquiry straight to our WhatsApp counter.</p>
+        <div class="field">
+          <label for="qName">Your Name</label>
+          <input id="qName" type="text" placeholder="e.g., Rajesh / School Name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="qService">Service Needed</label>
+          <select id="qService">
+            <option value="Printing & Xerox">Printing &amp; Xerox</option>
+            <option value="Digital Colour Printing">Digital Colour Printing</option>
+            <option value="ID Cards & Lanyards">ID Cards &amp; Lanyards</option>
+            <option value="Visiting Cards">Visiting Cards</option>
+            <option value="PVC Card Printing">PVC Card Printing</option>
+            <option value="Flex & Banner Printing">Flex &amp; Banner Printing</option>
+            <option value="Sun Board Signage">Sun Board Signage</option>
+            <option value="Invitation Cards">Wedding / Invitation Cards</option>
+            <option value="Photo Frames">Photo Frames &amp; Customized Printing</option>
+            <option value="Typing & DTP Work">Typing, DTP, Lamination &amp; Binding</option>
+            <option value="Stamps">Rubber / Self-Ink Stamps</option>
+            <option value="Other Print Job">Other Print Job</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="qNotes">Quantity / Size / Details</label>
+          <textarea id="qNotes" placeholder="e.g., 100 student ID cards with printed lanyards, or 500 visiting cards..."></textarea>
+        </div>
+        <button class="btn wa" type="submit" style="width:100%">Send Inquiry on WhatsApp →</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>SK Printers &amp; Computer</strong> · Dharamgarh, Kalahandi, Odisha · "We Print Your Imagination" · © 2026
+</footer>
+
+<div class="bar" aria-label="Quick Contact Actions">
+  <a class="btn call sm" href="tel:+916370424712">Call Now</a>
+  <a class="btn wa sm" href="https://wa.me/916370424712" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<script>
+(() => {
+  // Theme Toggle
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('sk_theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') {
+    root.setAttribute('data-theme', savedTheme);
+  }
+  themeBtn.addEventListener('click', () => {
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const current = root.getAttribute('data-theme') || (prefersDark ? 'dark' : 'light');
+    const next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('sk_theme', next);
+  });
+
+  // Mobile Menu Drawer
+  const menuBtn = document.getElementById('menuToggle');
+  const drawer = document.getElementById('mobileDrawer');
+  menuBtn.addEventListener('click', () => {
+    const open = drawer.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  drawer.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      drawer.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Service Category Filtering
+  const tabs = document.querySelectorAll('.tab-btn');
+  const tiles = document.querySelectorAll('#servicesGrid .tile');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.filter;
+      tabs.forEach(t => {
+        t.classList.toggle('active', t === tab);
+        t.setAttribute('aria-selected', String(t === tab));
+      });
+      tiles.forEach(tile => {
+        const match = filter === 'all' || tile.dataset.cat === filter;
+        tile.classList.toggle('is-hidden', !match);
+      });
+    });
+  });
+
+  // Pre-fill Quick WhatsApp Form from Service Cards
+  const serviceSelect = document.getElementById('qService');
+  const notesInput = document.getElementById('qNotes');
+  document.querySelectorAll('[data-service]').forEach(el => {
+    el.addEventListener('click', () => {
+      const target = el.dataset.service;
+      const opt = Array.from(serviceSelect.options).find(o => o.value === target);
+      if (opt) {
+        serviceSelect.value = opt.value;
+      } else {
+        serviceSelect.value = 'Other Print Job';
+        notesInput.value = `Interested in: ${target}. `;
+      }
+    });
+  });
+
+  // WhatsApp Quote Form Submit
+  document.getElementById('quoteForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('qName').value.trim();
+    const service = serviceSelect.value;
+    const notes = notesInput.value.trim();
+    const lines = [
+      'Hello SK Printers & Computer,',
+      name ? `Name: ${name}` : null,
+      `Service: ${service}`,
+      notes ? `Details: ${notes}` : 'Please share rates and turnaround time.'
+    ].filter(Boolean);
+    const url = `https://wa.me/916370424712?text=${encodeURIComponent(lines.join('\n'))}`;
+    window.open(url, '_blank', 'noopener');
+  });
+
+  // Lightbox Preview
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbCap = document.getElementById('lightboxCaption');
+  const lbClose = document.getElementById('lightboxClose');
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    lbImg.src = '';
+  }
+
+  document.querySelectorAll('.js-zoom').forEach(item => {
+    item.addEventListener('click', () => {
+      lbImg.src = item.dataset.src;
+      lbImg.alt = item.querySelector('img')?.alt || 'Print sample preview';
+      lbCap.textContent = item.dataset.caption || '';
+      lightbox.classList.add('open');
+    });
+  });
+  lbClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+  });
+})();
+</script>
+</body>
+</html>
